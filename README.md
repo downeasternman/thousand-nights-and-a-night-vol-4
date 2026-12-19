@@ -8,29 +8,33 @@ The cover shows Zumurrud enthroned, looking down at Ali Shar in ragged clothes.
 
 ## Download
 
-- [EPUB](https://github.com/downeasternman/thousand-nights-and-a-night-vol-4/releases/download/v1.0.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-4.epub) for phones, computers, and most reading apps.
-- [Kobo edition](https://github.com/downeasternman/thousand-nights-and-a-night-vol-4/releases/download/v1.0.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-4.kepub.epub). Copy this `.kepub.epub` file onto a Kobo.
+- [EPUB](https://github.com/downeasternman/thousand-nights-and-a-night-vol-4/releases/download/v1.1.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-4.epub) for phones, computers, and most reading apps.
+- [Kobo edition](https://github.com/downeasternman/thousand-nights-and-a-night-vol-4/releases/download/v1.1.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-4.kepub.epub). Copy this `.kepub.epub` file onto a Kobo.
 
-The same files are in this repository. Click a note number to open the note, then use the return mark to go back to the sentence.
+The same files are in this repository. The contents list opens with Burton’s tales, and each night from the Two Hundred and Thirty-eighth Night through the Three Hundred and Fifty-seventh Night sits under the tale where it begins. Poems are set so each verse stays readable on a phone or a Kobo. Click a note number to open the note, then use the return mark to go back to the sentence.
 
 ## What is in Volume 4
 
 Volume 4 finishes the Tale of Kamar al-Zaman. Ni’amah and Naomi is told inside that tale, and the conclusion follows. The volume then gives Ala al-Din Abu al-Shamat and the tales after it, including Ali Shar and Zumurrud, and closes with the King’s Daughter and the Ape.
+
+## Notes
+
+All 439 notes are linked. A note number opens the note at the end of that section, and the return mark goes back to the sentence.
 
 ## Other volumes
 
 - [Volume 1](https://github.com/downeasternman/thousand-nights-and-a-night-vol-1)
 - [Volume 2](https://github.com/downeasternman/thousand-nights-and-a-night-vol-2)
 - [Volume 3](https://github.com/downeasternman/thousand-nights-and-a-night-vol-3)
-- [Volume 4](https://github.com/downeasternman/thousand-nights-and-a-night-vol-4)
 - [Volume 5](https://github.com/downeasternman/thousand-nights-and-a-night-vol-5)
 - [Volume 6](https://github.com/downeasternman/thousand-nights-and-a-night-vol-6)
 - [Volume 7](https://github.com/downeasternman/thousand-nights-and-a-night-vol-7)
+- [Volume 8](https://github.com/downeasternman/thousand-nights-and-a-night-vol-8)
 - [All Burton editions](https://downeasternman.github.io/burton-editions/)
 
 ## Support this edition
 
-If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 8–10 of the Nights and prepare the Pilgrimage as two volumes.
+If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 9–10 of the Nights and prepare the Pilgrimage as two volumes.
 
 If you want another public-domain book prepared the same way, with linked notes and EPUB and Kobo files, open an issue on this repository and name the book.
 
